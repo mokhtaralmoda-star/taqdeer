@@ -1,7 +1,7 @@
 [build]
   command = "pnpm build"
   publish = "dist"
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- client/ shared/ package.json vite.config.ts index.html"
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- client/ shared/ package.json vite.config.ts index.html || exit 0"
 
 [[redirects]]
   from = "/*"
